@@ -93,4 +93,20 @@ public class StoreController {
         ra.addFlashAttribute("msg", "Cart updated");
         return "redirect:/cart";
     }
+
+    @GetMapping("/sale")
+    public String salePage() {
+        return "sale";
+    }
+
+    @GetMapping("/checkout")
+    public String checkout(Model model) {
+
+        model.addAttribute("cartItems", cartService.getCartItems());
+
+        model.addAttribute("cartTotal", cartService.getCartTotal());
+
+        return "checkout";
+    }
 }
+

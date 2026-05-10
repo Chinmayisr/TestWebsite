@@ -3,6 +3,7 @@ package com.darkpatterns.ecommerce.entity;
 import jakarta.persistence.*;
 import lombok.*;
 
+import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 @Entity
@@ -27,4 +28,19 @@ public class CartItem {
 
     @Column(name = "added_at", nullable = false)
     private LocalDateTime addedAt;
+
+    @Column(name = "cart_price")
+    private BigDecimal cartPrice;
+
+    public BigDecimal getSubtotal() {
+        return product.getPrice().multiply(BigDecimal.valueOf(quantity));
+    }
+
+    public BigDecimal getCartPrice() {
+        return cartPrice;
+    }
+
+    public void setCartPrice(BigDecimal cartPrice) {
+        this.cartPrice = cartPrice;
+    }
 }

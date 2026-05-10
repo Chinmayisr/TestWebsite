@@ -21,6 +21,11 @@
                     <a class="nav-link" href="${pageContext.request.contextPath}/products">Products</a>
                 </li>
                 <li class="nav-item">
+                    <a class="nav-link" href="${pageContext.request.contextPath}/sale">
+                        Sale
+                    </a>
+                </li>
+                <li class="nav-item">
                     <a class="nav-link" href="${pageContext.request.contextPath}/wishlist">
                         Wishlist (${wishlistCount})
                     </a>
