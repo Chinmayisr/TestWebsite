@@ -1,0 +1,25 @@
+body {
+    background: #f8f9fa;
+}
+
+.hero {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    color: white;
+    border-radius: 18px;
+    padding: 48px;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.section-title {
+    margin: 28px 0 16px;
+    font-weight: 700;
+}
+
+.small-muted {
+    color: #6c757d;
+    font-size: 0.92rem;
+}
